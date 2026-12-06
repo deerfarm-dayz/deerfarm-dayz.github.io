@@ -1,0 +1,19 @@
+# Deer Farm – DayZ PvE Server (Deer Isle, UK)
+
+> Friendly UK-hosted DayZ PvE server on the Deer Isle map, built around exploration. No traders, no flyable helicopters, raiding disabled. The best gear comes from the hardest places; something for solo survivors and full squads. 1PP and 3PP.
+
+- Join: DZSA Launcher, search "Deer Farm" (address 194.50.234.147:2680)
+- Discord: https://dsc.gg/deer-farm (active admin)
+- Map: Deer Isle v5.9 with long-standing map issues fixed. Restarts every 4 hours. Wipe every 3 months; next wipe 1 February 2027.
+- PvE: forced via PVEZ; attacking another player restores their health and mirrors the damage back to you. CodeLock and CarLock.
+- Death: loot on your body disappears; sell items over the radio to build insurance, then call your lost loot back in an airdrop.
+- Progression: lightweight perk tree; long seasons.
+- Endgame: S.T.A.G. Lab (collectable 3D printer), Sazan Island bunker with underwater caves, underwater bunker (diving), frozen bunker, RAF Harpur Hill (contaminated zone, NBC-suited mercenary snipers). Unique loot and legendary weapon blueprints printed on the 3D printer.
+- Events: infected camps, bandit-guarded helicrashes, moving and crashed convoys, crashed train, airdrops, shipwrecks, roaming hordes, AI attack helicopter in the north. Sieges: spend money to call waves of infected, Contractors and an attack helicopter on your location; kill-count competition.
+- Vehicles: hidden post-apocalyptic vehicles and a Harley-Davidson, respawning in place after a restart.
+- Wildlife: foxes, hares, squirrels, snakes, monitor lizards, tameable horses, dogs, sharks, blue whale.
+- Base: extended base building, crafting, farming, cooking, greenhouses, animal cabins, solar power with fridge, lamps, electric stove and clothes drier.
+- Rules: no building on or near roads, military bases or key landmarks; max one vehicle per player.
+
+## Pages
+- [Server page with features, rules and FAQ](https://deerfarm-dayz.github.io/)
