@@ -1,6 +1,6 @@
 # Deer Farm – DayZ PvE Server (Deer Isle, UK)
 
-> Friendly UK-hosted DayZ PvE server on the Deer Isle map, built around exploration. No traders, no player-flown helicopters, no raiding other survivors. The best gear comes from the hardest places; something for solo survivors and full squads. 1PP and 3PP.
+> Friendly UK-hosted DayZ PvE server on the Deer Isle map, built around exploration. No traders, no player-flown helicopters, no raiding other survivors. The best gear comes from the hardest places; 20 slots; suits solo players, small groups and full squads in the UK and Europe. 1PP and 3PP.
 
 - Join: DZSA Launcher, search "Deer Farm" (address 194.50.234.147:2680)
 - Discord: https://dsc.gg/deer-farm (active admin)
@@ -28,3 +28,4 @@
 - [The gunsmith's guide](https://deerfarm-dayz.github.io/gunsmith.html): Weapon guide for the Deer Farm DayZ PvE server: scope mounts, magnifiers, the SpecterDR, laser sights, and how stock, weight and stance affect your aim.
 - [The sea](https://deerfarm-dayz.github.io/sea.html): Underwater gameplay on the Deer Farm DayZ PvE server: diving, reefs, shipwreck salvage, sea chests, the Sea Shark submarine and autopilot, sharks and whales.
 - [Field reports](https://deerfarm-dayz.github.io/field-reports.html): Every field report from the Deer Farm DayZ PvE server on Deer Isle: the island’s story and each new feature, told by its survivors, newest first.
+- [How to choose a DayZ PvE server for solo players and small groups](https://deerfarm-dayz.github.io/choosing-a-dayz-pve-server.html): How to choose a DayZ PvE server as a solo player or small group: PvP zones, traders, raiding, wipes and maps, and who Deer Farm on Deer Isle suits.
