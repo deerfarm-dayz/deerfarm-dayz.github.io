@@ -2,6 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deerfarm-dayz.github.io/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://deerfarm-dayz.github.io/getting-started.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://deerfarm-dayz.github.io/contractors.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://deerfarm-dayz.github.io/locations.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://deerfarm-dayz.github.io/enemies.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://deerfarm-dayz.github.io/crafting.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://deerfarm-dayz.github.io/gunsmith.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://deerfarm-dayz.github.io/sea.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://deerfarm-dayz.github.io/field-reports.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>

@@ -30,7 +30,7 @@
       "@type": "GameServer",
       "name": "Deer Farm - Deer Isle | PvE | Base Building + | Craft | Farming",
       "url": "https://deerfarm-dayz.github.io/",
-      "description": "Friendly UK-hosted DayZ PvE server on Deer Isle built around exploration. No traders, no flyable helicopters, raiding disabled. Endgame bunkers with legendary weapon blueprints and a 3D printer, dynamic events, Sieges, loot insurance via radio airdrops, base building on solar power. 1PP and 3PP.",
+      "description": "Friendly UK-hosted DayZ PvE server on Deer Isle built around exploration. No traders, no player-flown helicopters, no raiding other survivors. Endgame bunkers with legendary weapon blueprints and a 3D printer, dynamic events, Sieges, loot insurance via radio airdrops, diving and a submarine, base building on solar power. 1PP and 3PP.",
       "game": {
         "@type": "VideoGame",
         "name": "DayZ",
@@ -46,7 +46,7 @@
           "name": "Is Deer Farm a PvE server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, forced PvE via PVEZ. If you attack another player, their health is restored and the damage is mirrored back to you. Raiding is disabled."
+            "text": "Yes, forced PvE via PVEZ. If you attack another player, their health is restored and the damage is mirrored back to you. Raiding other survivors is not allowed; only the infected-held camps may be raided."
           }
         },
         {
@@ -54,7 +54,7 @@
           "name": "Does Deer Farm have traders?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. There are no traders. Gear is found, crafted, printed on the 3D printer, or earned from events and endgame bunkers."
+            "text": "No. There are no traders. Gear is found, crafted, printed on the 3D printer, or earned from events and endgame bunkers. You can sell loot to the Contractors for credit, but they never sell you items."
           }
         },
         {
@@ -62,7 +62,7 @@
           "name": "Are there flyable helicopters?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No flyable helicopters. AI attack helicopters exist as enemies: one patrols the northern roads and one can join a Siege."
+            "text": "No player-flown helicopters. You can pay the Contractors to fly you somewhere as a passenger. AI attack helicopters exist as enemies: one patrols the northern mainland and one can join a Siege."
           }
         },
         {
@@ -70,7 +70,7 @@
           "name": "What happens to my loot when I die?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The loot on your body disappears. If you've sold items over the radio to build up insurance, you can use the radio to call your lost loot back in an airdrop."
+            "text": "The loot on your body disappears. If you've sold items over the radio to build up insurance, you can use the radio to call your lost loot back in an airdrop. There is no time limit, but only your latest death is kept."
           }
         },
         {
@@ -78,7 +78,7 @@
           "name": "Is it good for solo players, squads or new players?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Deer Farm is a friendly server with something for solo survivors and full squads. A season is long enough to see everything at your own pace."
+            "text": "Yes. Deer Farm is a friendly server with something for solo survivors and full squads. New survivors get starting credit and a three-stage contract with rewards. A season is long enough to see everything at your own pace."
           }
         },
         {
@@ -104,6 +104,22 @@
             "@type": "Answer",
             "text": "Every 3 months. The next wipe is planned for 1 February 2027."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get the 3D printer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Find it in the S.T.A.G. Lab, hidden under a military base, and carry it home. It prints medicine, ammunition, tools, base parts and legendary weapons from scrap you collect by searching."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I do in the endgame?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Raid bunkers for legendary weapon blueprints, call Sieges on your own position, race at Rockenheim, salvage shipwrecks, explore the pirate fort of Tortuga and hunt for hidden vehicles."
+          }
         }
       ]
     }
@@ -111,40 +127,25 @@
 }
 </script>
 
-<style>
-  :root { --bg:#14130f; --panel:#1e1c17; --text:#e9e4d8; --muted:#a69f8f; --accent:#c9a24a; --line:#34302a; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 Georgia, "Times New Roman", serif; }
-  a { color:var(--accent); }
-  header { position:relative; min-height:60vh; display:flex; align-items:flex-end;
-           background:#222 url("images/hero.jpg") center/cover no-repeat; }
-  header .shade { width:100%; padding:48px 24px 32px; background:linear-gradient(transparent, rgba(10,9,7,.92)); }
-  .wrap { max-width:860px; margin:0 auto; padding:0 24px; }
-  h1 { font-size:clamp(30px,5vw,48px); line-height:1.15; margin:0 0 8px; }
-  .tagline { font-size:19px; color:var(--muted); margin:0 0 20px; }
-  .join { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
-  .btn { display:inline-block; padding:10px 18px; border:1px solid var(--accent); border-radius:4px;
-         text-decoration:none; font-family:system-ui, sans-serif; font-size:15px; }
-  .btn.primary { background:var(--accent); color:#14130f; }
-  code { font-family:ui-monospace, Consolas, monospace; background:var(--panel); padding:2px 6px; border-radius:3px; }
-  section { padding:40px 0; border-bottom:1px solid var(--line); }
-  h2 { font-size:28px; margin:0 0 16px; }
-  h3 { font-size:20px; margin:24px 0 6px; }
-  ul { padding-left:22px; }
-  figure { margin:24px 0; }
-  figure img { width:100%; border-radius:4px; display:block; }
-  figcaption { color:var(--muted); font-size:14px; margin-top:6px; }
-  table { width:100%; border-collapse:collapse; font-size:16px; }
-  td, th { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
-  th { color:var(--muted); font-weight:normal; width:38%; }
-  details { background:var(--panel); border-radius:4px; padding:12px 16px; margin:10px 0; }
-  summary { cursor:pointer; font-weight:bold; }
-  footer { padding:32px 0 48px; color:var(--muted); font-size:14px; }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
+<nav class="menu" aria-label="Main">
+  <div class="wrap">
+    <a href="./" aria-current="page">Home</a>
+    <a href="getting-started.html">Getting started</a>
+    <a href="contractors.html">The Contractors</a>
+    <a href="locations.html">Locations</a>
+    <a href="enemies.html">Enemies &amp; events</a>
+    <a href="crafting.html">Base &amp; crafting</a>
+    <a href="gunsmith.html">Gunsmith</a>
+    <a href="sea.html">The sea</a>
+    <a href="field-reports.html">Field reports</a>
+  </div>
+</nav>
+
+<header class="hero">
   <div class="shade">
     <div class="wrap">
       <h1>Deer Farm – DayZ PvE Server on Deer Isle</h1>
@@ -163,12 +164,31 @@
 <section id="about">
   <h2>What kind of DayZ server is Deer Farm?</h2>
   <p>Deer Farm is a friendly PvE DayZ server on Deer Isle, hosted in the UK and built around exploration. There are no traders and no flyable helicopters: the best gear comes from the hardest places, and there's something here for solo survivors and full squads.</p>
-  <p>When you die, the loot on your body disappears, but your favourite gear doesn't have to be lost. Sell items over the radio to build up insurance, then use the radio to call your lost loot back in an airdrop.</p>
+  <p>When you die, the loot on your body disappears, but your favourite gear doesn't have to be lost. Sell items over the radio to build up insurance, then use the radio to call your lost loot back in an airdrop. <a href="getting-started.html#insurance">How loot insurance works</a>.</p>
+<figure>
+  <a href="images/contractors.jpg"><img src="images/contractors.jpg" alt="Contractor radio screen with a green bar showing that the player’s gear is fully covered" loading="lazy" width="2142" height="1188"></a>
+  <figcaption>Green: whatever you lose, you can buy back.</figcaption>
+</figure>
+</section>
+
+<section id="guides">
+  <h2>Survivor's guide</h2>
+  <ul class="guides">
+    <li><a href="getting-started.html">Getting started</a>: how to join, your first day, the newcomer contract and the rules</li>
+    <li><a href="contractors.html">The Contractors</a>: insurance, Sieges, intel, transport, hired guards and races, with prices</li>
+    <li><a href="locations.html">Locations</a>: endgame bunkers, fenced camps, the Archipelago, Tortuga and hidden vehicles</li>
+    <li><a href="enemies.html">Enemies and events</a>: who's out there and how to survive them</li>
+    <li><a href="crafting.html">Base and crafting</a>: the 3D printer, legendary weapons, solar power and home comforts</li>
+    <li><a href="gunsmith.html">Gunsmith's guide</a>: mounts, optics, lasers and steady aim</li>
+    <li><a href="sea.html">The sea</a>: diving, wrecks, sharks and the submarine</li>
+    <li><a href="field-reports.html">Field reports</a>: the island's story and every update</li>
+  </ul>
 </section>
 
 <section id="season">
   <h2>A season on Deer Farm</h2>
   <p>A season is long enough to see all of it at your own pace. A lightweight perk tree gives you steady progress for staying alive, with no flashy effects and nothing that pulls you out of the game.</p>
+  <p>New survivors start with a small retainer of credit and a three-stage contract that pays in tools, a tent and a proper weapon. <a href="getting-started.html#contract">See the newcomer contract</a>.</p>
 </section>
 
 <section id="endgame">
@@ -180,33 +200,52 @@
     <li><strong>Underwater bunker</strong>: a sealed military complex on the seabed, open only to divers with a diving tank.</li>
     <li><strong>Frozen bunker</strong>: a facility locked in freezing cold, where warm clothing and supplies matter as much as firepower.</li>
     <li><strong>RAF Harpur Hill</strong>: a military base in a contaminated zone, held by mercenary snipers in NBC suits.</li>
+    <li><strong>Tortuga</strong>: a sealed pirate fort in the hot Archipelago, with dark dungeons and sea chests below.</li>
+    <li><strong>KMUC, the Frozen Temple and the Carrier</strong>: the hardest places on the island, with the best blueprints.</li>
   </ul>
-  <figure>
-    <img src="images/bunker.jpg" alt="Inside an endgame underground bunker on the Deer Farm DayZ PvE server, Deer Isle" loading="lazy" width="1600" height="900">
-    <figcaption>Endgame bunkers reward preparation.</figcaption>
-  </figure>
+  <p><a href="locations.html">What to bring, and what each place holds</a>.</p>
+<figure>
+  <a href="images/bunker.jpg"><img src="images/bunker.jpg" alt="Snow-covered fortified island with lighthouses in the cold north-east of Deer Isle" loading="lazy" width="3175" height="1194"></a>
+  <figcaption>The frozen north-east.</figcaption>
+</figure>
+<figure>
+  <a href="images/stag-lab.jpg"><img src="images/stag-lab.jpg" alt="3D printer and blue blueprints on the floor of the S.T.A.G. Lab" loading="lazy" width="1600" height="593"></a>
+  <figcaption>The prize: a 3D printer, with blueprints scattered around it.</figcaption>
+</figure>
 </section>
 
 <section id="events">
   <h2>Dynamic events and AI</h2>
   <ul>
     <li>Infected camps fenced with barbed wire, ready to be raided and looted</li>
-    <li>Helicrashes guarded by bandits</li>
+    <li>Helicrashes guarded by the Half-Turned, infected hunters who can still shoot</li>
     <li>Moving convoys, crashed convoys and a crashed train</li>
     <li>Airdrops and shipwrecks</li>
     <li>Roaming infected hordes, and an AI attack helicopter patrolling the northern roads</li>
   </ul>
   <p>The harder the enemy, the better the loot.</p>
-  <figure>
-    <img src="images/contractors.jpg" alt="AI convoy on a road on Deer Isle, Deer Farm DayZ PvE server" loading="lazy" width="1600" height="900">
-    <figcaption>A convoy on the move.</figcaption>
-  </figure>
+  <p><a href="enemies.html">Meet the enemies</a>.</p>
+<figure>
+  <a href="images/convoy.jpg"><img src="images/convoy.jpg" alt="Contractor convoy with a Humvee and a truck on a dirt road on Deer Isle" loading="lazy" width="1600" height="670"></a>
+  <figcaption>Let it pass, and it lets you pass.</figcaption>
+</figure>
 
   <h3>Call a Siege</h3>
-  <p>If your money is piling up and you want a real fight, spend it to call a Siege on your own location. Waves of infected hordes, Contractors and an attack helicopter come at you, and every kill counts towards the server's kill-count competition. Pick your ground, dig in, and see how long you last.</p>
+  <p>If your money is piling up and you want a real fight, spend it to call a Siege on your own location. Waves of infected hordes, Contractors and an attack helicopter come at you, and every kill counts towards the server's kill-count competition. Pick your ground, dig in, and see how long you last. <a href="contractors.html#siege">What a Siege costs</a>.</p>
+
+  <h3>More from the Contractors</h3>
+  <p>The same radio sells satellite positions of convoys, crashes and hordes, helicopter flights across the island, and armed guards who follow you until the restart. At the Rockenheim circuit you can race Mustangs while armed Humvees shoot at your tyres.</p>
+<figure>
+  <a href="images/race.jpg"><img src="images/race.jpg" alt="Apocalyptic Mustang watching an armed Humvee drive the Rockenheim race circuit at dusk" loading="lazy" width="1600" height="858"></a>
+  <figcaption>A hunter takes the corner at Rockenheim.</figcaption>
+</figure>
 
   <h3>The vehicle hunt</h3>
-  <p>Post-apocalyptic vehicles are hidden across the islands, and if you're lucky you'll find a Harley-Davidson. Getting any of them out in one piece is a challenge of its own. When a vehicle is taken, a new one appears in the same spot after a restart, so the search is always worth it.</p>
+  <p>Post-apocalyptic vehicles are hidden across the islands, and if you're lucky you'll find a Harley-Davidson. Getting any of them out in one piece is a challenge of its own. When a vehicle is taken, a new one appears in the same spot after a restart, so the search is always worth it. <a href="locations.html#vehicles">More about the vehicles</a>.</p>
+<figure>
+  <a href="images/beast-below.jpg"><img src="images/beast-below.jpg" alt="Rusty armoured pickup truck with barred windows, overgrown with vines" loading="lazy" width="1600" height="662"></a>
+  <figcaption>Someone built it for a war they expected to win.</figcaption>
+</figure>
 </section>
 
 <section id="wildlife">
@@ -214,13 +253,22 @@
   <p>All the standard DayZ animals roam the island, plus foxes, hares, squirrels and snakes, with monitor lizards stalking the hot Archipelago. You can tame horses and raise dogs as companions. Sharks patrol the waters, and with some luck you might spot a blue whale.</p>
 </section>
 
+<section id="sea">
+  <h2>Below the surface</h2>
+  <p>Dive among coral reefs, strip shipwrecks and sunken planes for printer scrap, and open the sea chests beside them. A yellow research submarine called the Sea Shark still floats off the southern coast. She carries breathable air to the bottom and can sail herself along a course you plot on the radio. <a href="sea.html">Read about the sea</a>.</p>
+<figure>
+  <a href="images/submarine.jpg"><img src="images/submarine.jpg" alt="Survivor refuelling the yellow Sea Shark submarine beside its open hatch in DayZ" loading="lazy" width="1600" height="938"></a>
+  <figcaption>Topping up the Sea Shark before a dive.</figcaption>
+</figure>
+</section>
+
 <section id="base">
   <h2>Home life between expeditions</h2>
-  <p>Extended base building, rare-item crafting, farming, cooking and greenhouses, plus cabins for dogs, pigs, horses and chickens. Bases can run on solar power, so you can build a fridge, lamps, an electric stove and a clothes drier.</p>
-  <figure>
-    <img src="images/base.jpg" alt="Player base with solar panels and farming on the Deer Farm DayZ PvE server" loading="lazy" width="1600" height="900">
-    <figcaption>A player base running on solar power.</figcaption>
-  </figure>
+  <p>Extended base building, rare-item crafting, farming, cooking and greenhouses, plus cabins for dogs, pigs, horses and chickens. Bases can run on solar power, so you can build a fridge, lamps, an electric stove and a clothes drier. <a href="crafting.html">Base and crafting guide</a>.</p>
+<figure>
+  <a href="images/base.jpg"><img src="images/base.jpg" alt="Field guide to off-grid power in a DayZ base: solar panel, splitter, switch, lamps and water pump" loading="lazy" width="2576" height="2818"></a>
+  <figcaption>One room, wired from the sun.</figcaption>
+</figure>
 </section>
 
 <section id="qol">
@@ -230,7 +278,7 @@
 
 <section id="server">
   <h2>Server information</h2>
-  <table>
+  <table class="facts">
     <tr><th>Full name</th><td>Deer Farm - Deer Isle | PvE | Base Building + | Craft | Farming</td></tr>
     <tr><th>Address</th><td><code>194.50.234.147:2680</code></td></tr>
     <tr><th>How to join</th><td>DZSA Launcher → search "Deer Farm" → Play (mods download automatically)</td></tr>
@@ -239,7 +287,7 @@
     <tr><th>Restarts</th><td>Every 4 hours</td></tr>
     <tr><th>Wipe</th><td>Every 3 months, so there's time to reach the endgame. Next wipe: 1 February 2027</td></tr>
     <tr><th>Playstyle</th><td>Forced PvE via PVEZ. If you attack another player, their health is restored and the damage is mirrored back to you. No traders, no flyable helicopters.</td></tr>
-    <tr><th>Security</th><td>Raiding disabled. CodeLock and CarLock.</td></tr>
+    <tr><th>Security</th><td>Raiding other survivors is not allowed; only the infected-held camps may be raided. CodeLock and CarLock.</td></tr>
     <tr><th>Perspective</th><td>1PP and 3PP</td></tr>
     <tr><th>Discord</th><td><a href="https://dsc.gg/deer-farm">dsc.gg/deer-farm</a> (the admin is active and available for support and feedback)</td></tr>
   </table>
@@ -250,26 +298,29 @@
   <ul>
     <li>No building on or near roads, military bases or key landmarks. Heavy bases there cause FPS drops for passing players.</li>
     <li>Max one vehicle per player.</li>
+    <li>No raiding other survivors' bases. The infected-held camps are the only bases you may raid.</li>
   </ul>
 </section>
 
 <section id="faq">
   <h2>Frequently asked questions</h2>
-  <details open><summary>Is Deer Farm a PvE server?</summary><p>Yes, forced PvE via PVEZ. If you attack another player, their health is restored and the damage is mirrored back to you. Raiding is disabled.</p></details>
-  <details><summary>Does Deer Farm have traders?</summary><p>No. There are no traders. Gear is found, crafted, printed on the 3D printer, or earned from events and endgame bunkers.</p></details>
-  <details><summary>Are there flyable helicopters?</summary><p>No flyable helicopters. AI attack helicopters exist as enemies: one patrols the northern roads and one can join a Siege.</p></details>
-  <details><summary>What happens to my loot when I die?</summary><p>The loot on your body disappears. If you've sold items over the radio to build up insurance, you can use the radio to call your lost loot back in an airdrop.</p></details>
-  <details><summary>Is it good for solo players, squads or new players?</summary><p>Yes. Deer Farm is a friendly server with something for solo survivors and full squads. A season is long enough to see everything at your own pace.</p></details>
+  <details open><summary>Is Deer Farm a PvE server?</summary><p>Yes, forced PvE via PVEZ. If you attack another player, their health is restored and the damage is mirrored back to you. Raiding other survivors is not allowed; only the infected-held camps may be raided.</p></details>
+  <details><summary>Does Deer Farm have traders?</summary><p>No. There are no traders. Gear is found, crafted, printed on the 3D printer, or earned from events and endgame bunkers. You can sell loot to the Contractors for credit, but they never sell you items.</p></details>
+  <details><summary>Are there flyable helicopters?</summary><p>No player-flown helicopters. You can pay the Contractors to fly you somewhere as a passenger. AI attack helicopters exist as enemies: one patrols the northern mainland and one can join a Siege.</p></details>
+  <details><summary>What happens to my loot when I die?</summary><p>The loot on your body disappears. If you've sold items over the radio to build up insurance, you can use the radio to call your lost loot back in an airdrop. There is no time limit, but only your latest death is kept.</p></details>
+  <details><summary>Is it good for solo players, squads or new players?</summary><p>Yes. Deer Farm is a friendly server with something for solo survivors and full squads. New survivors get starting credit and a three-stage contract with rewards. A season is long enough to see everything at your own pace.</p></details>
   <details><summary>Is it first person or third person?</summary><p>Both 1PP and 3PP are allowed.</p></details>
   <details><summary>How do I join?</summary><p>Install the DZSA Launcher, search for "Deer Farm" and press Play. The launcher downloads all mods. Direct address: 194.50.234.147:2680.</p></details>
   <details><summary>When is the next wipe?</summary><p>Every 3 months. The next wipe is planned for 1 February 2027.</p></details>
+  <details><summary>How do I get the 3D printer?</summary><p>Find it in the S.T.A.G. Lab, hidden under a military base, and carry it home. It prints medicine, ammunition, tools, base parts and legendary weapons from scrap you collect by searching.</p></details>
+  <details><summary>What can I do in the endgame?</summary><p>Raid bunkers for legendary weapon blueprints, call Sieges on your own position, race at Rockenheim, salvage shipwrecks, explore the pirate fort of Tortuga and hunt for hidden vehicles.</p></details>
 </section>
 
 </main>
 
 <footer class="wrap">
   <p>Deer Farm DayZ PvE server · <a href="https://dsc.gg/deer-farm">Discord</a> · <a href="https://dayz-servers.org/server/184176/">dayz-servers.org listing</a></p>
-  <p>Last updated: 6 December 2026</p>
+  <p>Last updated: 27 December 2026</p>
 </footer>
 
 </body>
