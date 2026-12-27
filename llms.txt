@@ -1,19 +1,30 @@
 # Deer Farm – DayZ PvE Server (Deer Isle, UK)
 
-> Friendly UK-hosted DayZ PvE server on the Deer Isle map, built around exploration. No traders, no flyable helicopters, raiding disabled. The best gear comes from the hardest places; something for solo survivors and full squads. 1PP and 3PP.
+> Friendly UK-hosted DayZ PvE server on the Deer Isle map, built around exploration. No traders, no player-flown helicopters, no raiding other survivors. The best gear comes from the hardest places; something for solo survivors and full squads. 1PP and 3PP.
 
 - Join: DZSA Launcher, search "Deer Farm" (address 194.50.234.147:2680)
 - Discord: https://dsc.gg/deer-farm (active admin)
 - Map: Deer Isle v5.9 with long-standing map issues fixed. Restarts every 4 hours. Wipe every 3 months; next wipe 1 February 2027.
 - PvE: forced via PVEZ; attacking another player restores their health and mirrors the damage back to you. CodeLock and CarLock.
-- Death: loot on your body disappears; sell items over the radio to build insurance, then call your lost loot back in an airdrop.
+- Death: loot on your body disappears; sell items over the radio to build insurance, then call your lost loot back in an airdrop. No time limit; only the latest death is kept.
+- New players: starting credit and a three-stage newcomer contract (Recruit, Settler, Pioneer) that pays in tools, a tent and a KA-M.
 - Progression: lightweight perk tree; long seasons.
-- Endgame: S.T.A.G. Lab (collectable 3D printer), Sazan Island bunker with underwater caves, underwater bunker (diving), frozen bunker, RAF Harpur Hill (contaminated zone, NBC-suited mercenary snipers). Unique loot and legendary weapon blueprints printed on the 3D printer.
-- Events: infected camps, bandit-guarded helicrashes, moving and crashed convoys, crashed train, airdrops, shipwrecks, roaming hordes, AI attack helicopter in the north. Sieges: spend money to call waves of infected, Contractors and an attack helicopter on your location; kill-count competition.
+- Endgame: S.T.A.G. Lab (collectable 3D printer), Sazan Island bunker with underwater caves, underwater bunker (diving), frozen bunker, RAF Harpur Hill (contaminated zone, NBC-suited mercenary snipers). Also Tortuga (sealed pirate fort), KMUC, the Frozen Temple and the Carrier. Unique loot and legendary weapon blueprints printed on the 3D printer.
+- Events: infected camps, helicrashes guarded by the Half-Turned (armed infected), moving and crashed convoys, crashed train, airdrops, shipwrecks, roaming hordes, AI attack helicopter in the north. Sieges: spend money to call waves of infected, Contractors and an attack helicopter on your location; kill-count competition.
+- Contractor radio services, paid with credit from sold loot: satellite intel (50 to 3,000), helicopter transport as a passenger (500 + 1 per 2 metres), hired guards (2,000 each), Sieges (from 1,000), Mustang races at the Rockenheim circuit. The Contractors never sell items.
+- Sea: diving, coral reefs, shipwreck salvage, sea chests, a drivable submarine (the Sea Shark) with autopilot.
 - Vehicles: hidden post-apocalyptic vehicles and a Harley-Davidson, respawning in place after a restart.
 - Wildlife: foxes, hares, squirrels, snakes, monitor lizards, tameable horses, dogs, sharks, blue whale.
 - Base: extended base building, crafting, farming, cooking, greenhouses, animal cabins, solar power with fridge, lamps, electric stove and clothes drier.
-- Rules: no building on or near roads, military bases or key landmarks; max one vehicle per player.
+- Rules: no building on or near roads, military bases or key landmarks; max one vehicle per player; no raiding other survivors (infected-held camps may be raided).
 
 ## Pages
 - [Server page with features, rules and FAQ](https://deerfarm-dayz.github.io/)
+- [Getting started](https://deerfarm-dayz.github.io/getting-started.html): How to join the Deer Farm DayZ PvE server, what your first day on Deer Isle looks like, the newcomer contract, loot insurance and the server rules.
+- [The Contractors](https://deerfarm-dayz.github.io/contractors.html): What the Contractor radio does on the Deer Farm DayZ PvE server: loot insurance, Sieges, satellite intel, helicopter transport, hired guards and races, with prices.
+- [Places worth the trip](https://deerfarm-dayz.github.io/locations.html): Endgame locations on the Deer Farm DayZ server: S.T.A.G. Lab, Sazan Island, the frozen and underwater bunkers, RAF Harpur Hill, Tortuga and more, with what to bring.
+- [Enemies and events](https://deerfarm-dayz.github.io/enemies.html): Who you will fight on the Deer Farm DayZ PvE server: the Half-Turned, Contractor convoys, the patrol helicopter, hordes and drifting ships, and how to survive them.
+- [Base and crafting](https://deerfarm-dayz.github.io/crafting.html): Crafting on the Deer Farm DayZ PvE server: the 3D printer and scrap, legendary weapon blueprints, solar power, fridges and stoves, workshops and herbal teas.
+- [The gunsmith's guide](https://deerfarm-dayz.github.io/gunsmith.html): Weapon guide for the Deer Farm DayZ PvE server: scope mounts, magnifiers, the SpecterDR, laser sights, and how stock, weight and stance affect your aim.
+- [The sea](https://deerfarm-dayz.github.io/sea.html): Underwater gameplay on the Deer Farm DayZ PvE server: diving, reefs, shipwreck salvage, sea chests, the Sea Shark submarine and autopilot, sharks and whales.
+- [Field reports](https://deerfarm-dayz.github.io/field-reports.html): Every field report from the Deer Farm DayZ PvE server on Deer Isle: the island’s story and each new feature, told by its survivors, newest first.

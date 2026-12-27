@@ -1,0 +1,60 @@
+:root { --bg:#14130f; --panel:#1e1c17; --text:#e9e4d8; --muted:#a69f8f; --accent:#c9a24a; --line:#34302a; }
+* { box-sizing:border-box; }
+html { scroll-padding-top:16px; }
+body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 Georgia, "Times New Roman", serif; }
+a { color:var(--accent); }
+.wrap { max-width:860px; margin:0 auto; padding:0 24px; }
+
+/* Site menu */
+.menu { background:#0e0d0a; border-bottom:1px solid var(--line); font:15px/1.4 system-ui, sans-serif; }
+.menu .wrap { max-width:1100px; display:flex; flex-wrap:wrap; gap:0 18px; padding-top:6px; padding-bottom:6px; }
+.menu a { color:var(--text); text-decoration:none; padding:8px 0; border-bottom:2px solid transparent; }
+.menu a:hover { color:var(--accent); }
+.menu a[aria-current] { color:var(--accent); border-color:var(--accent); }
+
+/* Home page header */
+.hero { position:relative; min-height:60vh; display:flex; align-items:flex-end;
+        background:#222 url("images/hero.jpg") center/cover no-repeat; }
+.hero .shade { width:100%; padding:96px 0 32px; background:linear-gradient(transparent, rgba(10,9,7,.78) 35%, rgba(10,9,7,.94)); }
+.hero .tagline { color:var(--text); }
+/* Guide page header */
+.pagehead { padding:40px 0 0; }
+
+h1 { font-size:clamp(30px,5vw,48px); line-height:1.15; margin:0 0 8px; }
+.tagline { font-size:19px; color:var(--muted); margin:0 0 20px; }
+.join { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.btn { display:inline-block; padding:10px 18px; border:1px solid var(--accent); border-radius:4px;
+       text-decoration:none; font-family:system-ui, sans-serif; font-size:15px; }
+.btn.primary { background:var(--accent); color:#14130f; }
+code { font-family:ui-monospace, Consolas, monospace; background:var(--panel); padding:2px 6px; border-radius:3px; }
+section { padding:40px 0; border-bottom:1px solid var(--line); }
+h2 { font-size:28px; line-height:1.25; margin:0 0 16px; }
+h3 { font-size:20px; margin:24px 0 6px; }
+ul, ol { padding-left:22px; }
+li { margin:4px 0; }
+figure { margin:24px 0; }
+figure img { width:100%; height:auto; border-radius:4px; display:block; }
+figcaption { color:var(--muted); font-size:14px; margin-top:6px; }
+
+table { width:100%; border-collapse:collapse; font-size:16px; }
+td, th { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { color:var(--muted); font-weight:normal; }
+table.facts th { width:38%; }
+.scroll { overflow-x:auto; margin:16px 0; }
+
+.toc { font:15px/1.9 system-ui, sans-serif; padding:0 0 24px; border-bottom:1px solid var(--line); }
+.toc a { margin-right:16px; white-space:nowrap; }
+
+/* Links to the guide pages on the home page */
+.guides { list-style:none; padding:0; margin:0; }
+.guides li { padding:10px 0; border-bottom:1px solid var(--line); margin:0; }
+.guides li:last-child { border-bottom:0; }
+.guides a { font-weight:bold; }
+
+/* Field reports */
+.report time { color:var(--muted); font-size:15px; }
+.report h2 { margin:0 0 4px; }
+
+details { background:var(--panel); border-radius:4px; padding:12px 16px; margin:10px 0; }
+summary { cursor:pointer; font-weight:bold; }
+footer { padding:32px 0 48px; color:var(--muted); font-size:14px; }
